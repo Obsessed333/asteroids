@@ -1,0 +1,11 @@
+{"timestamp": "19:30:00.811", "elapsed_s": 5, "frame": 333, "type": "asteroid_shot"}
+{"timestamp": "19:30:00.893", "elapsed_s": 5, "frame": 338, "type": "asteroid_shot"}
+{"timestamp": "19:30:00.893", "elapsed_s": 5, "frame": 338, "type": "asteroid_split"}
+{"timestamp": "19:30:01.524", "elapsed_s": 6, "frame": 376, "type": "asteroid_shot"}
+{"timestamp": "19:30:01.524", "elapsed_s": 6, "frame": 376, "type": "asteroid_split"}
+{"timestamp": "19:30:03.834", "elapsed_s": 8, "frame": 515, "type": "asteroid_shot"}
+{"timestamp": "19:30:03.834", "elapsed_s": 8, "frame": 515, "type": "asteroid_split"}
+{"timestamp": "19:30:04.130", "elapsed_s": 8, "frame": 533, "type": "asteroid_shot"}
+{"timestamp": "19:30:06.471", "elapsed_s": 11, "frame": 674, "type": "asteroid_shot"}
+{"timestamp": "19:30:07.697", "elapsed_s": 12, "frame": 748, "type": "asteroid_shot"}
+{"timestamp": "19:30:07.697", "elapsed_s": 12, "frame": 748, "type": "asteroid_split"}
